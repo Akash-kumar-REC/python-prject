@@ -1,0 +1,32 @@
+{
+  "coord": { "lon": 72.8479, "lat": 19.0144 },
+  "weather": [
+    { "id": 711, "main": "Smoke", "description": "smoke", "icon": "50d" }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 303.12,
+    "feels_like": 302.38,
+    "temp_min": 303.09,
+    "temp_max": 303.14,
+    "pressure": 1017,
+    "humidity": 36,
+    "sea_level": 1017,
+    "grnd_level": 1016
+  },
+  "visibility": 2500,
+  "wind": { "speed": 3.6, "deg": 90 },
+  "clouds": { "all": 60 },
+  "dt": 1797659941,
+  "sys": {
+    "type": 1,
+    "id": 9052,
+    "country": "IN",
+    "sunrise": 1797644158,
+    "sunset": 1797683704
+  },
+  "timezone": 19800,
+  "id": 1275339,
+  "name": "Mumbai",
+  "cod": 200
+}
